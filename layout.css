@@ -1,0 +1,49 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.grid_2_1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.p2 {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .grid_2_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+  }
+
+  .p2 {
+    grid-column: auto;
+    order: 3;
+  }
+
+  .img {
+    order: 2;
+  }
+
+  .p1 {
+    order: 1;
+  }
+}
